@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تخته کلاس ریاضی</title>
+<meta name="claude:search" content="وایت‌برد آموزشی ریاضی فارسی برای معلم دبستان روی گوشی و تبلت. قلم، ماژیک، پاک‌کن، لیزر محوشونده، خط، فلش و مستطیل، قاب کودکانه یا شطرنجی و پس‌زمینه دلخواه، چند صفحه و بزرگ‌نمایی. ابزارهای آموزشی مثل ساعت با عقربه چرخان، محور اعداد، کسر، ارزش مکانی، مکعب‌های یکی و ده‌تایی، سکه، محور مختصات و جدول ضرب. شبیه تخته هوشمند کلاس.">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bar:#fff;--ink:#1e293b;--mute:#64748b;--acc:#db2777;--desk:#e0ecfb;--btn:#fdf2f8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bar:#1f2430;--ink:#f1f5f9;--mute:#94a3b8;--acc:#f472b6;--desk:#141821;--btn:#2d2633;color-scheme:dark}}
+:root[data-theme=dark]{--bar:#1f2430;--ink:#f1f5f9;--mute:#94a3b8;--acc:#f472b6;--desk:#141821;--btn:#2d2633;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+*{-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+body{margin:0;height:100%;display:flex;flex-direction:column;background:var(--desk);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;overflow:hidden}
+.bar{display:flex;gap:4px;overflow-x:auto;padding:6px;background:var(--bar);align-items:center;flex:none;border-bottom:2px dashed #f9a8d4}
+#bb{border-bottom:0;border-top:2px dashed #f9a8d4;justify-content:center}
+.b{flex:none;min-width:50px;border:0;background:var(--btn);color:var(--ink);border-radius:12px;padding:4px 6px;font:12px Vazirmatn,Tahoma,sans-serif;cursor:pointer;text-align:center}
+.b i{display:block;font-style:normal;font-size:19px;line-height:24px}
+.b.on{background:var(--acc);color:#fff}
+.b.edu{background:#2563eb;color:#fff}
+.b:disabled{opacity:.4}
+.sz{flex:none;display:flex;flex-direction:column;align-items:center;font-size:11px;padding:0 4px}.sz input{width:96px;direction:ltr;accent-color:var(--acc)}
+#mid{flex:1;display:flex;min-height:0}
+#tb{flex:none;display:flex;gap:9px;padding:9px 10px;overflow-x:auto;align-items:center;background:var(--bar);border-bottom:2px dashed #f9a8d4}
+#tb .b{width:50px;min-width:0;height:50px;flex:none;border-radius:50%;background:var(--c,var(--btn));padding:0;font-size:10px;line-height:1.15;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#1e293b;transition:transform .15s}
+#tb .b i{font-size:20px;line-height:22px}
+#tb .b.on{transform:scale(1.12);background:var(--c);color:#1e293b;box-shadow:0 0 0 3px var(--bar),0 0 0 6px var(--acc)}
+#tb .edu{width:56px;height:56px;background:linear-gradient(135deg,#f472b6,#a78bfa);color:#fff;box-shadow:0 3px 10px #db277755}
+#tb .b:nth-child(2){--c:#fecaca}#tb .b:nth-child(3){--c:#fed7aa}#tb .b:nth-child(4){--c:#fef08a}#tb .b:nth-child(5){--c:#bbf7d0}#tb .b:nth-child(6){--c:#bae6fd}#tb .b:nth-child(7){--c:#c7d2fe}#tb .b:nth-child(8){--c:#e9d5ff}#tb .b:nth-child(9){--c:#fbcfe8}
+#nm{flex:none;text-align:center;padding:2px 0 6px;background:var(--bar);color:var(--acc);font-weight:700;font-size:14px}
+#tg .b{color:#1e293b;border-radius:18px}
+#tg .b:nth-child(6n+1){background:#fce7f3}#tg .b:nth-child(6n+2){background:#e0f2fe}#tg .b:nth-child(6n+3){background:#fef9c3}#tg .b:nth-child(6n+4){background:#dcfce7}#tg .b:nth-child(6n+5){background:#ede9fe}#tg .b:nth-child(6n){background:#ffedd5}
+#pn{animation:up .25s ease-out}@keyframes up{from{transform:translateY(40px);opacity:0}}
+@media (prefers-reduced-motion:reduce){#pn{animation:none}#tb .b{transition:none}}
+.sw{flex:none;width:26px;height:26px;border-radius:50%;border:3px solid var(--bar);box-shadow:0 0 0 1px var(--mute);padding:0}
+.sw.on{box-shadow:0 0 0 3px var(--acc)}
+select{font:12px Vazirmatn,Tahoma;border-radius:10px;padding:6px;background:var(--btn);color:var(--ink);border:0}
+#wr{flex:1;overflow:auto}
+#sz{position:relative;margin:8px auto}
+#st{position:absolute;top:0;left:0;width:736px;height:1104px;transform-origin:0 0;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px #0003;background:#fff;touch-action:none}
+#bg,#ol,canvas{position:absolute;inset:0;width:736px;height:1104px}
+canvas{pointer-events:none}
+#bg.plain{background:#fff}
+#bg.grid{background:#fff linear-gradient(#dbeafe 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,#dbeafe 1px,transparent 1px) 0 0/32px 32px}
+#bg.own{background-size:cover;background-position:center}
+#bg.kid{background:linear-gradient(#93c5fd,#dbeafe 78%,#86efac 78%)}
+#fr,#dec{display:none}
+#bg.kid #fr{display:block;position:absolute;inset:60px 40px 120px;background:#fff;border:10px solid #f9a8d4;outline:3px dashed #ec4899;outline-offset:-22px;border-radius:70px}
+#bg.kid #dec{display:block}
+#dec span{position:absolute;font-size:78px}
+.o{position:absolute;transform-origin:0 0;pointer-events:none}
+#st.mv .o{pointer-events:auto}
+.o svg{display:block;overflow:visible}
+.o.sel{outline:2px dashed #2563eb88}
+.h{display:none;position:absolute;width:40px;height:40px;border-radius:50%;background:#2563eb33;color:#1e3a8a;font:22px/40px sans-serif;text-align:center}
+.o.sel .h{display:block}
+.h.x{top:-20px;left:-20px;background:#dc262633;color:#b91c1c}
+.h.r{bottom:-20px;right:-20px}
+#pg{min-width:56px;text-align:center;font-size:14px}
+#pn{position:fixed;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));max-height:60%;overflow-y:auto;background:var(--bar);border-radius:20px;box-shadow:0 4px 24px #0005;padding:12px;z-index:9}
+#pn[hidden]{display:none}
+#pn h3{margin:0 0 10px;color:#2563eb;font-size:17px}
+#pn .x{position:absolute;top:10px;left:12px}
+#tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+#tg .b{padding:10px 4px;font-size:13px}#tg .b i{font-size:28px;line-height:36px}
+</style></head><body>
+<nav id="tb"></nav>
+<div class="bar" id="ab"></div>
+<div id="mid"><div id="wr"><div id="sz"><div id="st">
+<div id="bg" class="kid"><div id="fr"></div><div id="dec"><span style="top:10px;left:14px">☀️</span><span style="top:0;left:320px">🎀</span><span style="top:18px;right:14px">🌳</span><span style="bottom:20px;left:20px">📚</span><span style="bottom:24px;left:330px">🌼</span><span style="bottom:20px;right:20px">🎒</span></div></div>
+<div id="ol"></div><canvas id="cv"></canvas><canvas id="ov"></canvas>
+</div></div></div></div>
+<div class="bar" id="bb">
+<button class="b" id="nx"><i>‹</i>بعدی</button><span id="pg"></span><button class="b" id="pv"><i>›</i>قبلی</button>
+<button class="b" id="ad"><i>＋</i>صفحه نو</button><button class="b" id="dp"><i>⧉</i>تکثیر</button><button class="b" id="dl"><i>－</i>حذف</button><button class="b" id="zo"><i>−</i>کوچک</button><button class="b" id="zi"><i>＋</i>بزرگ</button>
+</div>
+<div id="nm">آموزگار: طاهره مردانی</div>
+<div id="pn" hidden><h3>🎒 کیف ابزار ریاضی</h3><button class="b x" id="pc"><i>✕</i></button><div id="tg"></div></div>
+<input type="file" id="fi" accept="image/*" hidden>
+<script>
+const W=736,H=1104,$=s=>document.querySelector(s),fa=n=>n.toLocaleString('fa-IR');
+const st=$('#st'),cv=$('#cv'),ov=$('#ov'),ol=$('#ol'),bg=$('#bg'),c=cv.getContext('2d'),o=ov.getContext('2d');
+const dpr=Math.min(2,devicePixelRatio||1);[cv,ov].forEach(k=>{k.width=W*dpr;k.height=H*dpr});c.scale(dpr,dpr);o.scale(dpr,dpr);
+let sz=4,smart=false,tool='pen',col='#1e293b',pages=[np()],pi=0,zm=1,sc=1,sel=-1,cur=null,drag=null,laser=[],lid=0,lr=0;
+function np(){return{s:[],o:[],u:[],r:[]}}
+const P=()=>pages[pi];
+function snap(){const p=P();p.u.push(JSON.stringify({s:p.s,o:p.o}));if(p.u.length>60)p.u.shift();p.r=[]}
+function hist(a,b){const p=P();if(!p[a].length)return;p[b].push(JSON.stringify({s:p.s,o:p.o}));Object.assign(p,JSON.parse(p[a].pop()));render()}
+// --- ابزارهای آموزشی (SVG) ---
+const T=(x,y,t,s=20,f='#1e293b')=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle" fill="${f}" font-family="Vazirmatn,Tahoma">${t}</text>`;
+const sq=(x,y,s,f)=>`<rect x="${x}" y="${y}" width="${s}" height="${s}" fill="${f}" stroke="#1e3a8a" stroke-width="1.5"/>`;
+const G={
+clock:{n:'ساعت',e:'🕐',d:{h:300,m:0},f:d=>{let s=`<svg width="220" height="220"><circle cx="110" cy="110" r="104" fill="#fff" stroke="#db2777" stroke-width="8"/>`;for(let i=1;i<=12;i++){const a=i*Math.PI/6;s+=T(110+80*Math.sin(a),118-80*Math.cos(a),fa(i),22)}return s+`<line data-hd="h" x1="110" y1="110" x2="110" y2="58" stroke="#1e293b" stroke-width="10" stroke-linecap="round" transform="rotate(${d.h} 110 110)"/><line data-hd="m" x1="110" y1="110" x2="110" y2="30" stroke="#2563eb" stroke-width="7" stroke-linecap="round" transform="rotate(${d.m} 110 110)"/><circle cx="110" cy="110" r="8" fill="#db2777"/></svg>`}},
+line:{n:'محور اعداد',e:'📏',d:{},f:()=>{let s=`<svg width="640" height="80"><line x1="10" y1="30" x2="630" y2="30" stroke="#1e293b" stroke-width="3"/>`;for(let i=0;i<=10;i++){const x=30+i*58;s+=`<line x1="${x}" y1="18" x2="${x}" y2="42" stroke="#1e293b" stroke-width="3"/>`+T(x,70,fa(i),20)}return s+'</svg>'}},
+frac:{n:'کسر دایره‌ای',e:'🍕',d:{n:4,f:0,sh:'c'},f:d=>{const sh=d.sh||'c';let s='<svg width="320" height="262">',k=0;for(let i=0;i<d.n;i++){const on=d.f>>i&1;k+=on;const at=`data-sl="${i}" fill="${on?'#f472b6':'#fff'}" stroke="#9d174d" stroke-width="3"`;if(sh=='c'){if(d.n==1)s+=`<circle cx="100" cy="100" r="90" ${at}/>`;else{const a=i*2*Math.PI/d.n-Math.PI/2,b=a+2*Math.PI/d.n;s+=`<path ${at} d="M100 100L${100+90*Math.cos(a)} ${100+90*Math.sin(a)}A90 90 0 0 1 ${100+90*Math.cos(b)} ${100+90*Math.sin(b)}Z"/>`}}else{const r=sh=='r',w=r?200:180,h=r?120:180,pw=w/d.n;s+=`<rect x="${(r?0:10)+i*pw}" y="${r?40:10}" width="${pw}" height="${h}" ${at}/>`}}const bt=(v,x,w,t)=>`<g data-fc="${v}"><rect x="${x}" y="214" width="${w}" height="44" rx="22" fill="#fce7f3" stroke="#f9a8d4" stroke-width="2"/>`+T(x+w/2,244,t,v=='s'?18:28,'#9d174d')+'</g>';return s+T(265,88,fa(k),46,'#9d174d')+'<line x1="232" y1="104" x2="298" y2="104" stroke="#9d174d" stroke-width="4" stroke-linecap="round"/>'+T(265,152,fa(d.n),46,'#9d174d')+bt('-',0,56,'−')+bt('s',66,108,{c:'دایره',r:'مستطیل',s:'مربع'}[sh])+bt('+',184,56,'+')+'</svg>'}},
+pv:{n:'ارزش مکانی',e:'🔢',d:{},f:()=>{let s='<svg width="480" height="170">';['هزارگان','صدگان','دهگان','یکان'].forEach((t,i)=>{s+=`<rect x="${i*120}" y="0" width="120" height="50" fill="#f9a8d4" stroke="#9d174d" stroke-width="2"/><rect x="${i*120}" y="50" width="120" height="120" fill="#fff" stroke="#9d174d" stroke-width="2"/>`+T(i*120+60,33,t,20)});return s+'</svg>'}},
+u1:{n:'یکی',e:'🟦',d:{},f:()=>`<svg width="30" height="30">${sq(0,0,30,'#60a5fa')}</svg>`},
+u10:{n:'ده‌تایی',e:'🧱',d:{},f:()=>{let s='<svg width="30" height="300">';for(let i=0;i<10;i++)s+=sq(0,i*30,30,'#34d399');return s+'</svg>'}},
+u100:{n:'صدتایی',e:'⬛',d:{},f:()=>{let s='<svg width="300" height="300">';for(let i=0;i<100;i++)s+=sq(i%10*30,(i/10|0)*30,30,'#fbbf24');return s+'</svg>'}},
+u1000:{n:'هزارتایی',e:'🧊',d:{},f:()=>{let s='<svg width="200" height="200"><path d="M0 50H150V200H0Z" fill="#f87171"/><path d="M0 50L50 0H200L150 50Z" fill="#fca5a5"/><path d="M150 50L200 0V150L150 200Z" fill="#dc2626"/><g stroke="#7f1d1d" stroke-width="1">';for(let i=0;i<=10;i++){const k=i*15,j=i*5;s+=`<line x1="${k}" y1="50" x2="${k}" y2="200"/><line x1="0" y1="${50+k}" x2="150" y2="${50+k}"/><line x1="${k}" y1="50" x2="${50+k}" y2="0"/><line x1="${j}" y1="${50-j}" x2="${150+j}" y2="${50-j}"/><line x1="${150+j}" y1="${50-j}" x2="${150+j}" y2="${200-j}"/><line x1="150" y1="${50+k}" x2="200" y2="${k}"/>`}return s+'</g></svg>'}},
+axes:{n:'محور مختصات',e:'➕',d:{},f:()=>{let s='<svg width="330" height="330"><rect width="330" height="330" fill="#fff"/>';for(let i=0;i<=10;i++){const p=15+i*30;s+=`<line x1="${p}" y1="15" x2="${p}" y2="315" stroke="#cbd5e1"/><line x1="15" y1="${p}" x2="315" y2="${p}" stroke="#cbd5e1"/>`;if(i!=5)s+=T(p,182,fa(i-5),12)+T(152,p+5,fa(5-i),12)}return s+'<line x1="15" y1="165" x2="315" y2="165" stroke="#1e293b" stroke-width="3"/><line x1="165" y1="15" x2="165" y2="315" stroke="#1e293b" stroke-width="3"/></svg>'}},
+times:{n:'جدول ضرب',e:'✖️',d:{},f:()=>{let s='<svg width="396" height="396">';for(let r=0;r<11;r++)for(let k=0;k<11;k++){const h=!r||!k;s+=`<rect x="${k*36}" y="${r*36}" width="36" height="36" fill="${h?'#fbcfe8':'#fff'}" stroke="#9d174d"/>`+(r||k?T(k*36+18,r*36+25,fa(h?r+k:r*k),15):'')}return s+'</svg>'}}
+};
+G.fr2={n:'کسر مستطیلی',e:'▭',d:{n:4,f:0,sh:'r'},f:G.frac.f};G.fr3={n:'کسر مربعی',e:'◻️',d:{n:4,f:0,sh:'s'},f:G.frac.f};
+[5,10,50,100].forEach(v=>G['c'+v]={n:`سکه ${fa(v)} ریالی`,e:'🪙',d:{},f:()=>`<svg width="80" height="80"><circle cx="40" cy="40" r="37" fill="#fcd34d" stroke="#b45309" stroke-width="4"/><circle cx="40" cy="40" r="29" fill="none" stroke="#d97706" stroke-width="2"/>${T(40,42,fa(v),v>50?20:24,'#78350f')}${T(40,60,'ریال',12,'#78350f')}</svg>`});
+// --- نوار ابزار ---
+const mk=(p,id,ic,tx,cl='b')=>{const b=document.createElement('button');b.className=cl;b.id=id;b.innerHTML=`<i>${ic}</i>${tx}`;p.append(b);return b};
+mk($('#tb'),'edu','🎒','کیف ابزار','b edu').onclick=()=>$('#pn').hidden=false;
+[['mv','✋','جابه‌جایی'],['laser','🔴','لیزر'],['pen','✏️','قلم'],['hl','🖍️','ماژیک'],['er','🧽','پاک‌کن'],['line','╱','خط'],['arrow','↗','فلش']].forEach(([id,ic,tx])=>mk($('#tb'),'t-'+id,ic,tx).onclick=()=>setTool(id));
+['#1e293b','#db2777','#2563eb','#16a34a','#f59e0b'].forEach((k,i)=>{const b=document.createElement('button');b.className='sw'+(i?'':' on');b.style.background=k;b.onclick=()=>{col=k;document.querySelectorAll('.sw').forEach(x=>x.classList.toggle('on',x==b));if(['mv','laser','er'].includes(tool))setTool('pen')};$('#ab').append(b)});
+const ab=$('#ab');
+[['rect','▭','مستطیل'],['circ','◯','دایره'],['sq','◻','مربع'],['tri','△','مثلث']].forEach(([id,ic,tx])=>mk(ab,'t-'+id,ic,tx).onclick=()=>setTool(id));
+mk(ab,'sm','✨','شکل هوشمند').onclick=()=>{smart=!smart;$('#sm').classList.toggle('on',smart);if(smart)setTool('pen')};
+ab.insertAdjacentHTML('beforeend','<label class="sz">اندازه<input type="range" id="rg" min="1" max="30" value="4"></label>');
+$('#rg').oninput=e=>sz=+e.target.value;
+ab.insertAdjacentHTML('beforeend','<select id="fs"><option value="kid">قاب کودکانه</option><option value="plain">سفید ساده</option><option value="grid">شطرنجی</option></select>');
+mk(ab,'my','🖼️','پس‌زمینه من').onclick=()=>$('#fi').click();
+mk(ab,'un','↶','برگرد').onclick=()=>hist('u','r');
+mk(ab,'re','↷','جلو').onclick=()=>hist('r','u');
+mk(ab,'cl','🗑️','پاک کردن').onclick=()=>{snap();P().s=[];P().o=[];render()};
+mk(ab,'fu','⛶','تمام‌صفحه').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}};
+$('#fs').onchange=e=>bg.className=e.target.value;
+$('#fi').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{bg.className='own';bg.style.backgroundImage=`url(${r.result})`};r.readAsDataURL(f);e.target.value=''};
+Object.entries(G).forEach(([k,g])=>mk($('#tg'),'g-'+k,g.e,g.n).onclick=()=>{snap();P().o.push({k,x:180,y:260,s:1,d:JSON.parse(JSON.stringify(g.d))});sel=P().o.length-1;$('#pn').hidden=true;setTool('mv')});
+$('#pc').onclick=()=>$('#pn').hidden=true;
+function setTool(t){tool=t;st.classList.toggle('mv',t=='mv');document.querySelectorAll('.b[id^="t-"]').forEach(b=>b.classList.toggle('on',b.id=='t-'+t));if(t!='mv')sel=-1;ro()}
+// --- رسم ---
+function ds(x,k){x.save();x.lineCap=x.lineJoin='round';x.strokeStyle=k.c;x.lineWidth=k.w;x.globalAlpha=k.a||1;x.globalCompositeOperation=k.t=='er'?'destination-out':'source-over';const p=k.p,[a,b]=p;x.beginPath();
+if(k.t=='rect')x.strokeRect(a[0],a[1],b[0]-a[0],b[1]-a[1]);
+else if(k.t=='line'||k.t=='arrow'){x.moveTo(...a);x.lineTo(...b);x.stroke();if(k.t=='arrow'){const g=Math.atan2(b[1]-a[1],b[0]-a[0]),L=16+k.w*2;x.beginPath();x.moveTo(b[0]-L*Math.cos(g-.45),b[1]-L*Math.sin(g-.45));x.lineTo(...b);x.lineTo(b[0]-L*Math.cos(g+.45),b[1]-L*Math.sin(g+.45));x.stroke()}}
+else if(k.t=='circ'){x.arc(a[0],a[1],Math.hypot(b[0]-a[0],b[1]-a[1]),0,Math.PI*2);x.stroke()}
+else if(k.t=='sq'){const s=Math.max(Math.abs(b[0]-a[0]),Math.abs(b[1]-a[1]));x.strokeRect(a[0],a[1],s*Math.sign(b[0]-a[0]||1),s*Math.sign(b[1]-a[1]||1))}
+else if(k.t=='tri'){x.moveTo((a[0]+b[0])/2,a[1]);x.lineTo(b[0],b[1]);x.lineTo(a[0],b[1]);x.closePath();x.stroke()}
+else if(k.t=='poly'){x.moveTo(...a);p.slice(1).forEach(q=>x.lineTo(...q));x.closePath();x.stroke()}
+else{x.moveTo(...a);for(let i=1;i<p.length;i++)x.quadraticCurveTo(p[i-1][0],p[i-1][1],(p[i-1][0]+p[i][0])/2,(p[i-1][1]+p[i][1])/2);x.lineTo(...p[p.length-1]);x.stroke()}x.restore()}
+function render(){c.clearRect(0,0,W,H);P().s.forEach(k=>ds(c,k));sel=-1;ro();$('#pg').textContent=fa(pi+1)+' / '+fa(pages.length)}
+function ro(){$('#dp').disabled=$('#dl').disabled=sel<0;ol.innerHTML='';P().o.forEach((b,i)=>{const e=document.createElement('div');e.className='o'+(i==sel?' sel':'');e.style.cssText=`left:${b.x}px;top:${b.y}px;transform:scale(${b.s})`;e.dataset.i=i;e.innerHTML=G[b.k].f(b.d)+'<b class="h x" data-a="x">✕</b><b class="h r" data-a="r">⤡</b>';ol.append(e)})}
+const pt=e=>{const r=st.getBoundingClientRect();return[Math.round((e.clientX-r.left)/sc),Math.round((e.clientY-r.top)/sc)]};
+function lz(){if(lr)return;lr=1;(function f(){const t=performance.now();laser=laser.filter(p=>t-p[2]<900);o.clearRect(0,0,W,H);o.lineCap='round';o.lineWidth=7;for(let i=1;i<laser.length;i++)if(laser[i][3]==laser[i-1][3]){o.strokeStyle=`rgba(239,68,68,${1-(t-laser[i][2])/900})`;o.beginPath();o.moveTo(laser[i-1][0],laser[i-1][1]);o.lineTo(laser[i][0],laser[i][1]);o.stroke()}if(laser.length)requestAnimationFrame(f);else{lr=0;o.clearRect(0,0,W,H)}})()}
+st.addEventListener('pointerdown',e=>{const q=pt(e);st.setPointerCapture(e.pointerId);
+if(tool=='mv'){const t=e.target,oe=t.closest('.o');if(!oe){sel=-1;ro();return}const i=+oe.dataset.i,b=P().o[i];
+ if(t.dataset.a=='x'){snap();P().o.splice(i,1);sel=-1;ro();return}
+ const sl=t.closest('[data-sl]'),fc=t.closest('[data-fc]');
+ if(sl||fc){snap();if(sl)b.d.f^=1<<+sl.dataset.sl;else{const v=fc.dataset.fc;if(v=='s'){const L=['c','r','s'];b.d.sh=L[(L.indexOf(b.d.sh||'c')+1)%3]}else{b.d.n=Math.max(1,Math.min(12,b.d.n+(v=='+'?1:-1)));b.d.f&=(1<<b.d.n)-1}}sel=i;ro();return}
+ snap();sel=i;ro();const el=ol.children[i],hd=t.dataset.hd;
+ drag={b,el,q,x:b.x,y:b.y,s:b.s,m:hd?'h':t.dataset.a=='r'?'r':'m',hd,hn:hd&&el.querySelector(`[data-hd=${hd}]`)};return}
+if(tool=='laser'){lid++;laser.push([...q,performance.now(),lid]);cur={t:'laser'};lz();return}
+cur={t:tool,c:col,w:tool=='hl'?sz*5:tool=='er'?sz*7:sz,a:tool=='hl'?.35:1,p:SH.includes(tool)?[q,q]:[q]}});
+st.addEventListener('pointermove',e=>{const q=pt(e);
+if(drag){const d=drag,b=d.b,dx=q[0]-d.q[0],dy=q[1]-d.q[1];
+ if(d.m=='m'){b.x=d.x+dx;b.y=d.y+dy;d.el.style.left=b.x+'px';d.el.style.top=b.y+'px'}
+ else if(d.m=='r'){b.s=Math.max(.3,Math.min(4,d.s+(dx+dy)/300));d.el.style.transform=`scale(${b.s})`}
+ else{const a=(Math.atan2(q[0]-(b.x+110*b.s),-(q[1]-(b.y+110*b.s)))*180/Math.PI+360)%360;b.d[d.hd]=Math.round(a);d.hn.setAttribute('transform',`rotate(${b.d[d.hd]} 110 110)`)}return}
+if(!cur)return;
+if(cur.t=='laser'){laser.push([...q,performance.now(),lid]);return}
+if(SH.includes(cur.t))cur.p[1]=q;else{cur.p.push(q);if(cur.t=='er'){ds(c,{...cur,p:cur.p.slice(-2)});return}}
+o.clearRect(0,0,W,H);ds(o,cur)});
+const SH=['line','arrow','rect','circ','sq','tri'];
+function sd(q,a,b){const dx=b[0]-a[0],dy=b[1]-a[1],l=dx*dx+dy*dy;let t=l?((q[0]-a[0])*dx+(q[1]-a[1])*dy)/l:0;t=Math.max(0,Math.min(1,t));return Math.hypot(q[0]-a[0]-t*dx,q[1]-a[1]-t*dy)}
+function rdp(p,e){if(p.length<3)return p;const a=p[0],b=p[p.length-1];let m=0,k=0;for(let i=1;i<p.length-1;i++){const d=sd(p[i],a,b);if(d>m){m=d;k=i}}return m>e?rdp(p.slice(0,k+1),e).slice(0,-1).concat(rdp(p.slice(k),e)):[a,b]}
+function rec(k){const p=k.p;if(p.length<8)return k;let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9,L=0;p.forEach((q,i)=>{x0=Math.min(x0,q[0]);y0=Math.min(y0,q[1]);x1=Math.max(x1,q[0]);y1=Math.max(y1,q[1]);if(i)L+=Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1])});
+ const w=x1-x0,h=y1-y0,D=Math.hypot(w,h),a=p[0],b=p[p.length-1],g=Math.hypot(b[0]-a[0],b[1]-a[1]),ce=[(x0+x1)/2,(y0+y1)/2];if(D<30)return k;
+ if(g>.9*L)return{...k,t:'line',p:[a,b]};if(g>.25*D)return k;
+ let A=0;for(let i=0;i<p.length;i++){const q=p[i],n=p[(i+1)%p.length];A+=q[0]*n[1]-n[0]*q[1]}A=Math.abs(A)/2;const pr=L+g;
+ if(4*Math.PI*A/(pr*pr)>.85){const r=(w+h)/4;return{...k,t:'circ',p:[ce,[ce[0]+r,ce[1]]]}}
+ let f=0,m=0;p.forEach((q,i)=>{const d=Math.hypot(q[0]-a[0],q[1]-a[1]);if(d>m){m=d;f=i}});const e=D*.07,v=rdp(p.slice(0,f+1),e).concat(rdp(p.slice(f),e).slice(1));v.pop();
+ for(let i=0;i<v.length&&v.length>3;){if(sd(v[i],v[(i+v.length-1)%v.length],v[(i+1)%v.length])<e)v.splice(i,1);else i++}
+ if(v.length==3)return{...k,t:'poly',p:v};
+ if(v.length==4){if(Math.abs(w-h)<.15*Math.max(w,h)){const s=(w+h)/4;return{...k,t:'rect',p:[[ce[0]-s,ce[1]-s],[ce[0]+s,ce[1]+s]]}}return{...k,t:'rect',p:[[x0,y0],[x1,y1]]}}
+ return v.length<=6?{...k,t:'poly',p:v}:k}
+const up=()=>{drag=null;if(!cur)return;if(smart&&cur.t=='pen')cur=rec(cur);if(cur.t!='laser'){snap();P().s.push(cur);o.clearRect(0,0,W,H);ds(c,cur)}cur=null};
+st.addEventListener('pointerup',up);st.addEventListener('pointercancel',up);
+// --- صفحه‌ها و بزرگ‌نمایی ---
+$('#dp').onclick=()=>{if(sel<0)return;snap();const b=JSON.parse(JSON.stringify(P().o[sel]));b.x+=30;b.y+=30;P().o.push(b);sel=P().o.length-1;ro()};
+$('#dl').onclick=()=>{if(sel<0)return;snap();P().o.splice(sel,1);sel=-1;ro()};
+$('#ad').onclick=()=>{pages.splice(pi+1,0,np());pi++;render()};
+$('#nx').onclick=()=>{if(pi<pages.length-1){pi++;render()}};
+$('#pv').onclick=()=>{if(pi>0){pi--;render()}};
+$('#zi').onclick=()=>{zm=Math.min(3,zm*1.25);lay()};$('#zo').onclick=()=>{zm=Math.max(1,zm/1.25);lay()};
+function lay(){const w=$('#wr');sc=Math.min((w.clientWidth-16)/W,(w.clientHeight-16)/H)*zm;$('#sz').style.width=W*sc+'px';$('#sz').style.height=H*sc+'px';st.style.transform=`scale(${sc})`}
+addEventListener('resize',lay);lay();setTool('pen');render();
+</script></body></html>
